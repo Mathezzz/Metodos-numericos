@@ -4,4 +4,4 @@ Implementação em **Python** de métodos numéricos para determinação de raí
 
 ## Arquivos
 
-- \Falsa-posicao-completa.py\ — Método da Falsa Posição (*Regula Falsi*) para encontrar raízes de funções.
+- `Falsa-posicao-completa.py` — Método da Falsa Posição (*Regula Falsi*) para encontrar raízes de funções.
